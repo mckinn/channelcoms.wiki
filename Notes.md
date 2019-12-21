@@ -2,3 +2,4 @@
 * it appears that...
   * the bot/user needs to be in the channel to participate
   * it is not clear how to get past the failures on chat:write:user for some API endpoints - more research is needed.
+
